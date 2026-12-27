@@ -13,15 +13,15 @@
       "id": "resource:README.md",
       "path": "README.md",
       "media_type": "text/markdown",
-      "bytes": 1163,
-      "sha256": "44266a6a685d47baf70bd9eb3ded942eae82a63f1d5cdc8d52471532068571d3"
+      "bytes": 1387,
+      "sha256": "fb24014b37242d25308535df37807666ffc6deeb6e747e2d471a9b2f7577586f"
     },
     {
       "id": "resource:SKILL.md",
       "path": "SKILL.md",
       "media_type": "text/markdown",
-      "bytes": 2458,
-      "sha256": "f5aeb36cddca9e7dadd0a442027625ac5a9a4857edc82b68a02378e702bc5f05"
+      "bytes": 2460,
+      "sha256": "3f856c012e5021aca7b11c4b7ac1d109b3682894a00de5e38a4c6087af7e8561"
     },
     {
       "id": "resource:spec.json",

@@ -1,6 +1,6 @@
 ---
 name: ib-pebble-cut-font
-description: Asset-usage skill for Pebble Cut, a chunky relaxed hand-painted gouache display font by intobrand (42 glyphs: A-Z, 0-9, & . ! ? - /). Use when applying Pebble Cut webfont (.woff2/.ttf) or standalone single-letter SVGs to brand headlines, packaging, posters, badges, and web hero sections.
+description: "Asset-usage skill for Pebble Cut, a chunky relaxed hand-painted gouache display font by intobrand (42 glyphs: A-Z, 0-9, & . ! ? - /). Use when applying Pebble Cut webfont (.woff2/.ttf) or standalone single-letter SVGs to brand headlines, packaging, posters, badges, and web hero sections."
 ---
 
 # Pebble Cut — Brand Display Font Usage Skill
