@@ -1,0 +1,34 @@
+{
+  "name": "Pebble Cut",
+  "version": "1.2.0",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1213,
+      "sha256": "9dd4afaf897b65d684cf349070e6a85e0a4999180868af8f62ad14ebd2832153"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 1163,
+      "sha256": "44266a6a685d47baf70bd9eb3ded942eae82a63f1d5cdc8d52471532068571d3"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 2458,
+      "sha256": "f5aeb36cddca9e7dadd0a442027625ac5a9a4857edc82b68a02378e702bc5f05"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 860,
+      "sha256": "b861c4d5866941018026da8a5a5d10869ec7111d253ac0e78fee4f33202ba2ee"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "ib-pebble-cut-font",
+  "slug": "pebble-cut",
+  "version": "1.2.0",
+  "category": "brand-font",
+  "style": "Relaxed Wonky Gouache Display",
+  "glyph_count": 42,
+  "charset": "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&.!?-/",
+  "lowercase_fallback": "mapped-to-uppercase",
+  "upem": 1000,
+  "cap_height": 720,
+  "kerning_pairs": 38,
+  "kerning_tables": [
+    "GPOS",
+    "kern-format-0"
+  ],
+  "recommended_min_size_px": 48,
+  "recommended_line_height": [
+    0.95,
+    1.1
+  ],
+  "font_files": {
+    "ttf": "assets/fonts/pebble-cut.ttf",
+    "woff2": "assets/fonts/pebble-cut.woff2"
+  },
+  "glyph_ink": "#111111",
+  "type_tester": {
+    "accent": {
+      "background": "#F7E7D9",
+      "foreground": "#4B2A24"
+    },
+    "charset_hint": "A–Z · 0–9 · & . ! ? - /",
+    "direct_downloads": false
+  },
+  "display_name": "Pebble Cut",
+  "count": 42
+}
